@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "email": "alex@example.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "CLI Tool",
+      "description": "Build CLI",
+      "user_id": 1,
+      "due_date": "2026-06-20",
+      "tasks": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Implement add-task",
+      "project_id": 1,
+      "assigned_to": 1,
+      "status": "pending"
+    }
+  ]
+}
